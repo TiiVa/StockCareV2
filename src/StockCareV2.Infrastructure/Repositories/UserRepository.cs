@@ -36,7 +36,8 @@ namespace StockCareV2.Infrastructure.Repositories
                 FirstName = entity.FirstName,
                 LastName = entity.LastName,
                 Email = entity.Email,
-                UserName = entity.UserName
+                UserName = entity.UserName,
+                IsActive = entity.IsActive
 
             };
 

@@ -10,6 +10,6 @@ namespace StockCareV2.Application.DTOs
         public string UserName { get; set; } = null!;
         public string? Email { get; set; }
         public bool IsActive { get; set; }
-        public List<OrderDto>? Orders { get; set; }
+        public List<OrderDto>? Orders { get; set; } 
     }
 }
