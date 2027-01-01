@@ -51,44 +51,6 @@ namespace StockCareV2.Api
 
             var app = builder.Build();
 
-            //app.MapGet("/products", async ([FromServices] IProductRepository repo) =>
-            //{
-            //    var products = await repo.GetAllAsync();
-
-            //    return products;
-            //});
-            //app.MapGet("/products/{id}", async ([FromServices] IProductRepository repo, Guid id) =>
-            //{
-            //    var product = await repo.GetByIdAsync(id);
-
-            //    return product;
-            //});
-            //app.MapPost($"/products", async ([FromServices] IProductRepository repo, ProductDto p) =>
-            //{
-            //    var productEntity = p.ConvertToProduct();
-
-            //    await repo.AddAsync(productEntity);
-
-            //});
-            //app.MapPut("/products/{id}", async (IProductRepository repo, Guid id, ProductDto p) =>
-            //{
-            //    var productEntity = p.ConvertToProduct();
-                
-            //    await repo.UpdateAsync(productEntity, id);
-
-            //});
-            //app.MapDelete("/products/{id}", async (IProductRepository repo, Guid id) => 
-            //{
-            //    await repo.DeleteAsync(id);
-            //});
-
-            // Configure the HTTP request pipeline.
-
-            //if (app.Environment.IsDevelopment())
-            //{
-            //    app.MapOpenApi();
-            //}
-
             app.UseHttpsRedirection();
 
             app.UseCors("BlazorClient");

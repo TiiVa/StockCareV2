@@ -12,13 +12,13 @@ namespace StockCareV2.Application.DTOs.Converters
                 Id = stock.Id,
                 IsActive = stock.IsActive,
                 SupplierName = stock.SupplierName,
-                ProductsOnStock = stock.ProductsOnStock.Select(x => new OrderProductDto
+                ProductsOnStock = stock.ProductsOnStock?.Select(x => new OrderProductDto
                 {
                     ProductId = x.ProductId,
                     StockId = x.StockId,
                     OrderSum = x.OrderSum,
                     Quantity = x.Quantity
-                }).ToList()
+                }).ToList() ?? new List<OrderProductDto>()
             };
 
             if (stock.Orders is not null) d.Orders = stock.Orders.Select(x => x.ConvertToDto()).ToList();

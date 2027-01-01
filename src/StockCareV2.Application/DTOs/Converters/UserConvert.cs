@@ -9,6 +9,8 @@ namespace StockCareV2.Application.DTOs.Converters
     {
         public static UserDto ConvertToDto(this User user)
         {
+            if (user is null) throw new ArgumentNullException(nameof(user));
+
             var d = new UserDto
             {
                 Id = user.Id,
@@ -16,13 +18,15 @@ namespace StockCareV2.Application.DTOs.Converters
                 LastName = user.LastName,
                 Email = user.Email,
                 UserName = user.UserName,
-                Orders = user.Orders.Select(o => new OrderDto()
+                Orders = user.Orders?.Select(o => new OrderDto
                 {
                     Id = o.Id,
                     UserId = o.UserId
 
-                }).ToList()
+                }).ToList() ?? new List<OrderDto>()
             };
+
+            
 
             return d;
         }

@@ -22,11 +22,4 @@
     <ProjectReference Include="..\StockCareV2.Infrastructure\StockCareV2.Infrastructure.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Endpoints\User\Delete\" />
-    <Folder Include="Endpoints\User\GetAll\" />
-    <Folder Include="Endpoints\User\GetById\" />
-    <Folder Include="Endpoints\User\Update\" />
-  </ItemGroup>
-
 </Project>
